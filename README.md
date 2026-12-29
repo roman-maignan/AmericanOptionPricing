@@ -1,6 +1,6 @@
 # American Option Pricing (Longstaff-Schwartz)
 
-Projet Pricing ING4 2026-2027, énoncé 1 (ECE Paris, majeure finance quantitative).
+Projet de groupe Pricing réalisé collectivement en ING4 à l'ECE Paris (2026–2027), énoncé 1 (ECE Paris, majeure finance quantitative).
 
 On price des calls et des puts américains par Monte-Carlo. À chaque date d'exercice on compare
 le payoff immédiat à la valeur de continuation, estimée par une régression sur les trajectoires
